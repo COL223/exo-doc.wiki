@@ -23,7 +23,7 @@ Dans le champ prévu à cet effet :
 
 L'application se connecte à l’API OpenWeatherMap et affiche :
 
-🌦️ Météo actuelle : Orléans
-Température : 12°C
-Humidité : 60%
+🌦️ Météo actuelle : Orléans|
+Température : 12°C|
+Humidité : 60%|
 Conditions : ciel dégagé
